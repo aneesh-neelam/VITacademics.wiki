@@ -12,6 +12,6 @@ Check out the sample data in [this directory] (https://github.com/aneesh-neelam/
 * /api/vellore/data/refresh?regno=(regno): **Returns Course data with attendance and marks in JSON format**
 
 #### Current Status:
-* The backend for Vellore campus is now complete, ready for all courses. 
-* The backend for the Chennai campus is still in development. 
+* The Backend for Vellore campus is now complete, ready for all courses. 
+* The Backend for the Chennai campus is still in development. 
 * The WebApp is also still in progress. 
