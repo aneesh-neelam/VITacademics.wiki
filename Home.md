@@ -1,1 +1,17 @@
-Welcome to the VITacademics wiki!
+**VITacademics** is an app for **managing academics** in the **Vellore Institute of Technology, Vellore as well as Chennai campus**. 
+
+Written using Node.js, this acts as a custom built API for our client applications on Android, iOS, Windows Phone and even this WebApp itself. 
+
+The VITacademics Backend application extracts data from the official [university website] (https://academics.vit.ac.in/parent/parent_login.asp). 
+
+##### API reference for Vellore Campus:
+Check out the sample data in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/vellore/sample_data/Previous-Sem)
+* /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the captcha image**
+* /api/vellore/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into academics with the given credentials**
+* /api/vellore/data/firsttime?regno=(regno): **Returns the Timetable, Course data with attendance and marks in JSON format**
+* /api/vellore/data/refresh?regno=(regno): **Returns Course data with attendance and marks in JSON format**
+
+#### Current Status:
+* The backend for Vellore campus is now complete, ready for all courses. 
+* The backend for the Chennai campus is still in development. 
+* The WebApp is also still in progress. 
