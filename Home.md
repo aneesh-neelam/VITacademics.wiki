@@ -13,5 +13,5 @@ Check out the sample data in [this directory] (https://github.com/aneesh-neelam/
 
 #### Current Status:
 * The Backend for Vellore campus is now complete, ready for all courses. 
-* The Backend for the Chennai campus is still in development. 
+* The Backend for the Chennai campus is still under development. 
 * The WebApp is also still in progress. 
