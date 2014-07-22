@@ -4,6 +4,8 @@ Written using Node.js, this acts as a custom built API for our client applicatio
 
 The VITacademics Backend application extracts data from the official [university website] (https://academics.vit.ac.in/parent/parent_login.asp). 
 
+This Backend and WebApp is hosted [here] (http://vitacademics-rel.herokuapp.com/). 
+
 ##### API reference for Vellore Campus:
 Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/vellore/sample-data/)
 * /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the captcha image**
