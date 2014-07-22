@@ -10,7 +10,7 @@ This Backend and WebApp is hosted [here] (http://vitacademics-rel.herokuapp.com/
 Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/vellore/sample-data/)
 * /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the captcha image**
 * /api/vellore/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into academics with the given credentials**
-* /api/vellore/data/firsttime?regno=(regno): **Returns the Timetable, Course data with attendance and marks in JSON format**
+* /api/vellore/data/first?regno=(regno): **Returns the Timetable, Course data with attendance and marks in JSON format**
 * /api/vellore/data/refresh?regno=(regno): **Returns Course data with attendance and marks in JSON format**
 
 #### Status
