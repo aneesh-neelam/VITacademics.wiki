@@ -13,13 +13,13 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/vellore/login/auto?regno=(regno)&dob=(dob): **Automatically parses and submits Captcha, logging into [Academics](https://academics.vit.ac.in/parent/parent_login.asp) with the given credentials**
 * /api/vellore/data/first?regno=(regno): **Returns the Timetable, Course data with attendance and marks, and a new Token for sharing Timetable, all in JSON format**
 * /api/vellore/data/refresh?regno=(regno): **Returns Course data with updated attendance and marks, all in JSON format**
-* /api/vellore/friends/regenerate?regno=(regno): **Generates and returns a new Token that can be used for sharing Timetable**
-* /api/vellore/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner**
+* /api/vellore/friends/regenerate?regno=(regno): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
+* /api/vellore/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner, all in JSON format**
 
 #### Status
-* Scraping and Storing Timetable, Attendance and Marks for Vellore campus in a consolidated format is complete
+* Scraping and Storing Timetable, Attendance and Marks for Vellore campus in a consolidated JSON format is complete
 * Sharing Timetable with Friends is complete
 * Automated Captcha Parsing is currently under development
 * The Backend for the Chennai campus is not yet implemented due to the recent unavailability of Chennai campus' Parent Login
-* The WebApp is also still under development
+* The WebApp is still under development
 * The proposed Notice System for classes is not yet implemented
