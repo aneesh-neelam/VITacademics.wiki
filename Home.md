@@ -10,13 +10,16 @@ This Backend and WebApp is hosted [here] (http://vitacademics-rel.herokuapp.com/
 Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/vellore/sample-data/)
 * /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the captcha image**
 * /api/vellore/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into academics with the given credentials**
-* /api/vellore/data/first?regno=(regno): **Returns the Timetable, Course data with attendance and marks in JSON format**
-* /api/vellore/data/refresh?regno=(regno): **Returns Course data with attendance and marks in JSON format**
+* /api/vellore/login/auto?regno=(regno)&dob=(dob): **Automatically parses and submits captcha, logging into academics with the given credentials**
+* /api/vellore/data/first?regno=(regno): **Returns the Timetable, Course data with attendance and marks and a new Token for sharing Timetable, all in JSON format**
+* /api/vellore/data/refresh?regno=(regno): **Returns Course data with updated attendance and updated marks in JSON format**
+* /api/vellore/friends/regenerate?regno=(regno): **Generates and returns a new token that can be used for sharing timetable**
+* /api/vellore/friends/share?token=(token): **Returns timetable and basic course data of the given token's owner**
 
 #### Status
 * Scraping and Storing Timetable, Attendance and Marks for Vellore campus in a consolidated format is complete
-* Automated Captcha Parsing is not yet implemented
-* The Backend for the Chennai campus is still under development
-* The WebApp is also still under development
 * Sharing Timetable with Friends is not yet implemented
-* Notice System for classes not yet implemented
+* Automated Captcha Parsing is currently under development
+* The Backend for the Chennai campus is not yet implemented due to the recent unavailability of Chennai campus' Parent Login
+* The WebApp is also still under development
+* The proposed Notice System for classes is not yet implemented
