@@ -1,4 +1,4 @@
-**VITacademics** is an app for **managing academics** in **VIT University, Vellore and Chennai**. 
+**VITacademics** is an app for **managing academics** in **VIT University, Vellore and Chennai campuses**. 
 
 Written using Node.js, this acts as a custom built API for our client applications on Android, iOS, Windows Phone and even this WebApp itself
 
@@ -27,7 +27,7 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/chennai/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner, all in JSON format**
 
 #### Status
-* Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campus in a consolidated JSON format is complete **However the [University Website for Chennai campus] (http://27.251.102.132/parent) is currently outdated and buggy, hence only the previous semester's data sans marks is available at this time**
+* Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campuses in a consolidated JSON format is complete **However the [University Website for Chennai campus] (http://27.251.102.132/parent) is currently outdated and buggy. Hence for the Chennai campus students, only the previous semester's data sans marks is available at this time**
 * Sharing Timetable with Friends is complete
 * Automated Captcha Parsing is currently under development
 * The WebApp is still under development
