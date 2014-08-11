@@ -29,7 +29,7 @@ Check out the sample data for previous and current semesters in [this directory]
 #### Status
 * Scraping and Storing Timetable, Attendance and Marks for Vellore campus in a consolidated JSON format is complete
 * Sharing Timetable with Friends is complete
-* Scraping and Storing Timetable, Attendance and Marks for Vellore campus in a consolidated JSON format is complete. **However the [University Website for Chennai campus] (http://27.251.102.132/parent) is outdated and buggy, hence only the Previous Semester data is available at this time. 
+* Scraping and Storing Timetable, Attendance and Marks for Vellore campus in a consolidated JSON format is complete. **However the [University Website for Chennai campus] (http://27.251.102.132/parent) is currently outdated and buggy, hence only the previous semester's data sans marks is available at this time**
 * Automated Captcha Parsing is currently under development
 * The WebApp is still under development
 * The proposed Notice System for classes is not yet implemented
