@@ -15,6 +15,7 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/vellore/data/refresh?regno=(regno): **Returns Course data with updated attendance and marks, all in JSON format**
 * /api/vellore/friends/regenerate?regno=(regno): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
 * /api/vellore/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner, all in JSON format**
+* /api/vellore/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
 ##### API reference for Chennai Campus:
 Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/sample-data)
@@ -25,6 +26,7 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/chennai/data/refresh?regno=(regno): **Returns Course data with updated attendance and marks, all in JSON format**
 * /api/chennai/friends/regenerate?regno=(regno): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
 * /api/chennai/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner, all in JSON format**
+* /api/chennai/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
 #### Status
 * Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campuses in a consolidated JSON format is complete. **However the [University Website for Chennai campus] (http://27.251.102.132/parent) is currently outdated and buggy. Hence for the Chennai campus students, only the previous semester's data sans marks is available at this time**
