@@ -6,6 +6,8 @@ The VITacademics Backend application extracts data from the official VIT Univers
 
 This Backend and WebApp is hosted [here] (http://vitacademics-rel.herokuapp.com/)
 
+**regno=(regno) must be substituted as regno=11BCE0260**
+
 ##### API reference for Vellore Campus:
 Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/sample-data)
 * /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the Captcha image**
