@@ -13,9 +13,9 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the Captcha image**
 * /api/vellore/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into [Academics](https://academics.vit.ac.in/parent/parent_login.asp) with the given credentials**
 * /api/vellore/login/auto?regno=(regno)&dob=(dob): **Automatically parses and submits Captcha, logging into [Academics](https://academics.vit.ac.in/parent/parent_login.asp) with the given credentials**
-* /api/vellore/data/first?regno=(regno): **Returns the Timetable, Course data with attendance and marks, and a new Token for sharing Timetable, all in JSON format**
-* /api/vellore/data/refresh?regno=(regno): **Returns Course data with updated attendance and marks, all in JSON format**
-* /api/vellore/friends/regenerate?regno=(regno): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
+* /api/vellore/data/first?regno=(regno)&dob=(dob): **Returns the Timetable, Course data with attendance and marks, and a new Token for sharing Timetable, all in JSON format**
+* /api/vellore/data/refresh?regno=(regno)&dob=(dob): **Returns Course data with updated attendance and marks, all in JSON format**
+* /api/vellore/friends/regenerate?regno=(regno)&dob=(dob): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
 * /api/vellore/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner, all in JSON format**
 * /api/vellore/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
@@ -24,9 +24,9 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/chennai/login/manual?regno=(regno): **Returns the bitmap of the Captcha image**
 * /api/chennai/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into [Academics](http://27.251.102.132/parent) with the given credentials**
 * /api/chennai/login/auto?regno=(regno)&dob=(dob): **Automatically parses and submits Captcha, logging into [Academics](http://27.251.102.132/parent) with the given credentials**
-* /api/chennai/data/first?regno=(regno): **Returns the Timetable, Course data with attendance and marks, and a new Token for sharing Timetable, all in JSON format**
-* /api/chennai/data/refresh?regno=(regno): **Returns Course data with updated attendance and marks, all in JSON format**
-* /api/chennai/friends/regenerate?regno=(regno): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
+* /api/chennai/data/first?regno=(regno)&dob=(dob): **Returns the Timetable, Course data with attendance and marks, and a new Token for sharing Timetable, all in JSON format**
+* /api/chennai/data/refresh?regno=(regno)&dob=(dob): **Returns Course data with updated attendance and marks, all in JSON format**
+* /api/chennai/friends/regenerate?regno=(regno)&dob=(dob): **Generates and returns a new Token that can be used for sharing Timetable, in JSON format**
 * /api/chennai/friends/share?token=(token): **Returns Timetable and basic Course data of the given Token's owner, all in JSON format**
 * /api/chennai/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
