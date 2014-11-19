@@ -31,9 +31,9 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/chennai/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
 #### Status
-* Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campuses in a consolidated JSON format is complete. 
+* Login to VIT Academmics Parent Login using manual Captcha submission or automated Captcha parsing
+* Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campuses in a consolidated JSON format is complete
 * Sharing Timetable with Friends is complete
-* Automated Captcha Parsing is close to completion (See this [branch](https://github.com/aneesh-neelam/VITacademics/tree/captcha-auto))
 * Getting Grades is still under development (See this [branch](https://github.com/aneesh-neelam/VITacademics/tree/grades))
 * The WebApp is still under development
-* The proposed Notice System for classes is not yet implemented
+* The Notice System for classes is not yet implemented
