@@ -31,7 +31,7 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/chennai/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
 #### Status
-* Login to VIT Academmics Parent Login using manual Captcha submission or automated Captcha parsing
+* Login to VIT Academics Parent Login using Manual Captcha Submission or Automated Captcha Parsing
 * Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campuses in a consolidated JSON format is complete
 * Sharing Timetable with Friends is complete
 * Getting Grades is still under development (See this [branch](https://github.com/aneesh-neelam/VITacademics/tree/grades))
