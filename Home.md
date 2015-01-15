@@ -1,6 +1,6 @@
 **VITacademics** is an app for **managing academics** in **VIT University, Vellore and Chennai campuses**. 
 
-Written using Node.js, this acts as a custom built API for our client applications on Android, iOS, Windows Phone and even this WebApp itself
+Written using Node.js, this acts as a custom built API for our client applications on Android, iOS, Windows Phone and even for the WebApp
 
 The VITacademics Backend application extracts data from the official VIT University websites for [Vellore Campus] (https://academics.vit.ac.in/parent/parent_login.asp) and [Chennai Campus] (http://27.251.102.132/parent)
 
@@ -34,6 +34,6 @@ Check out the sample data for previous and current semesters in [this directory]
 * Login to VIT Academics Parent Login using Manual Captcha Submission or Automated Captcha Parsing
 * Scraping and Storing Timetable, Attendance and Marks for Vellore and Chennai campuses in a consolidated JSON format is complete
 * Sharing Timetable with Friends is complete
-* Getting Grades is still under development (See this [branch](https://github.com/aneesh-neelam/VITacademics/tree/grades))
+* Getting Grades is still under development (See this [branch](https://github.com/aneesh-neelam/VITacademics/tree/development))
 * The WebApp is still under development
 * The Notice System for classes is not yet implemented
