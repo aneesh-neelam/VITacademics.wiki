@@ -9,7 +9,7 @@ This Backend and WebApp is hosted [here] (http://vitacademics-rel.herokuapp.com/
 **regno=(regno) must be substituted as regno=11BCE0260**
 
 ##### API reference for Vellore Campus:
-Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/sample-data)
+Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/release/api/sample-data)
 * /api/vellore/login/manual?regno=(regno): **Returns the bitmap of the Captcha image**
 * /api/vellore/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into [Academics](https://academics.vit.ac.in/parent/parent_login.asp) with the given credentials**
 * /api/vellore/login/auto?regno=(regno)&dob=(dob): **Automatically parses and submits Captcha, logging into [Academics](https://academics.vit.ac.in/parent/parent_login.asp) with the given credentials**
@@ -20,7 +20,7 @@ Check out the sample data for previous and current semesters in [this directory]
 * /api/vellore/friends/share?regno=(regno)&dob=(dob): **Returns Timetable and basic Course data of the given Credentials' owner, all in JSON format**
 
 ##### API reference for Chennai Campus:
-Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/master/api/sample-data)
+Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/release/api/sample-data)
 * /api/chennai/login/manual?regno=(regno): **Returns the bitmap of the Captcha image**
 * /api/chennai/login/submit?regno=(regno)&dob=(dob)&captcha=(captcha): **Submits and logs into [Academics](http://27.251.102.132/parent) with the given credentials**
 * /api/chennai/login/auto?regno=(regno)&dob=(dob): **Automatically parses and submits Captcha, logging into [Academics](http://27.251.102.132/parent) with the given credentials**
