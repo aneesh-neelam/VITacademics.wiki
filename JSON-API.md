@@ -13,7 +13,7 @@ Values for Campus (Case Sensitive):
 * vellore
 * chennai
 
-Values for RegBo and DoB (Case Insensitive): 
+Possible Values (Case Insensitive): 
 * RegNo: 11bce0260
 * DoB: 01011970
 * Token: ABC123
