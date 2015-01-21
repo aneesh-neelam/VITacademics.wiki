@@ -5,7 +5,7 @@ This Backend acts as a custom built API for our client applications on Android, 
 The VITacademics Backend application extracts data from the official VIT University websites for [Vellore Campus] (https://academics.vit.ac.in/parent/parent_login.asp) and [Chennai Campus] (http://27.251.102.132/parent)
 
 * The [release branch](https://github.com/aneesh-neelam/VITacademics/tree/release) is hosted [here](http://vitacademics-rel.herokuapp.com/)
-* The [development branch](https://github.com/aneesh-neelam/VITacademics/tree/development) is hosted [here](http://vitacademics-rel.herokuapp.com/)
+* The [development branch](https://github.com/aneesh-neelam/VITacademics/tree/development) is hosted [here](http://vitacademics-dev.herokuapp.com/)
 
 Check API Reference [here](https://github.com/aneesh-neelam/VITacademics/wiki/JSON-API). 
 
