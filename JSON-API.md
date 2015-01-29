@@ -1,4 +1,4 @@
-Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/release/api/sample-data)
+Check out the sample data for previous and current semesters in [this directory] (https://github.com/aneesh-neelam/VITacademics/tree/0.12-release/api/sample-data)
 * /api/{campus}/system: **Returns information about the supported client apps and global messages to users**
 * /api/{campus}/login/manual?regno={regno}: **Returns the bitmap of the Captcha image**
 * /api/{campus}/login/submit?regno={regno}&dob={dob}&captcha={captcha}: **Submits and logs in with the given credentials**
