@@ -15,9 +15,9 @@ The user has to first to login through the following request:
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-dev.herokuapp.com/api/v2/<campus>/login
 where:
 
-  * <reg-number> is to be replaced with your registration number (case insensitive)  
-  * <dob> is to be replaced with date of birth (eg. 12051994)
-  * <campus> can have the values (case sensitive):
+  * reg-number is to be replaced with your registration number (case insensitive)  
+  * dob is to be replaced with date of birth (eg. 12051994)
+  * campus can have the values (case sensitive):
 
     * vellore
     * chennai
@@ -28,7 +28,7 @@ The data can be fetched (for the first time) or refreshed by the usage of the fo
 
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-dev.herokuapp.com/api/v2/<campus>/refresh
 
-where the values for <reg-number>,<dob>,<campus> are to be the same as above.
+where the values for reg-number,dob,campus are the same as above.
 
 ####Token
 
