@@ -9,7 +9,7 @@ All requests to the API should be HTTP POST Requests.
 #####Logging In
 The user has to first to login through the following Request:  
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-dev.herokuapp.com/api/v2/<campus>/login
+    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/login
 where:
 
   * reg-number is to be replaced with your registration number (case insensitive)  
@@ -23,7 +23,7 @@ where:
 
 The data can be fetched (for the first time) or refreshed by the usage of the following request:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-dev.herokuapp.com/api/v2/<campus>/refresh
+    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/refresh
 
 where the values for reg-number, dob, campus are the same as above. 
 
@@ -31,17 +31,17 @@ where the values for reg-number, dob, campus are the same as above.
 
 The token to share the timetable with a friend can be obtained by the following:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" http://vitacademics-dev.herokuapp.com/api/v2/<campus>/token
+    $ curl --data "regno=<reg-number>&dob=<dob>" http://vitacademics-rel.herokuapp.com/api/v2/<campus>/token
 
 ####Share
 
 The token obtained from above can be used to share timetable data who's credentials were used above to generate the token:
 
-    $ curl --data "token=<token>" http://vitacademics-dev.herokuapp.com/api/v2/<campus>/share
+    $ curl --data "token=<token>" http://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
 
 Sharing can be done directly through:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" http://vitacademics-dev.herokuapp.com/api/v2/<campus>/share
+    $ curl --data "regno=<reg-number>&dob=<dob>" http://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
 
 This returns the timetable of the person who's credentials were given.  
 
