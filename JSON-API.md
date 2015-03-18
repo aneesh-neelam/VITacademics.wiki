@@ -1,22 +1,19 @@
-This has the API v2 Reference. For the Legacy API Reference, check [here](https://github.com/aneesh-neelam/VITacademics/wiki/Legacy-JSON-API). 
+This is the API v2 Reference. For the Legacy API Reference, check [here](https://github.com/aneesh-neelam/VITacademics/wiki/Legacy-JSON-API). 
 
-The JSON API v2 for VITacademics Backend.
-
-API is to be accessed through post requests to  `vitacademics-rel.herokuapp.com`  
+Data is to be accessed through HTTP POST Requests to  `https://vitacademics-rel.herokuapp.com/`  
 All data is received as JSON.  
 
-
 ###Usage
-All requests to the API should be POST requests.
+All requests to the API should be HTTP POST Requests.
 
 #####Logging In
-The user has to first to login through the following request:  
+The user has to first to login through the following Request:  
 
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-dev.herokuapp.com/api/v2/<campus>/login
 where:
 
   * reg-number is to be replaced with your registration number (case insensitive)  
-  * dob is to be replaced with date of birth (eg. 12051994)
+  * dob is to be replaced with your date of birth (eg. 12051994)
   * campus can have the values (case sensitive):
 
     * vellore
@@ -28,17 +25,17 @@ The data can be fetched (for the first time) or refreshed by the usage of the fo
 
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-dev.herokuapp.com/api/v2/<campus>/refresh
 
-where the values for reg-number,dob,campus are the same as above.
+where the values for reg-number, dob, campus are the same as above. 
 
 ####Token
 
-The token to share the time table with a friend can be obtained by the following:
+The token to share the timetable with a friend can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>" http://vitacademics-dev.herokuapp.com/api/v2/<campus>/token
 
 ####Share
 
-The token obtained from above can be used to share time table data who's credentials were used above to generate the token:
+The token obtained from above can be used to share timetable data who's credentials were used above to generate the token:
 
     $ curl --data "token=<token>" http://vitacademics-dev.herokuapp.com/api/v2/<campus>/share
 
@@ -46,11 +43,11 @@ Sharing can be done directly through:
 
     $ curl --data "regno=<reg-number>&dob=<dob>" http://vitacademics-dev.herokuapp.com/api/v2/<campus>/share
 
-This returns the time table of the person who's credentials were given.  
+This returns the timetable of the person who's credentials were given.  
 
 ###Return Values
 
-A successful log in returns a JSON like the following:
+A successful login returns a JSON object like the following:
 
     {"reg_no":"<reg-number>","dob":"<dob>","campus":"<campus>","status":{"message":"Successful Execution","code":0}}
 
@@ -71,21 +68,21 @@ A successful token generation would return the token in a JSON:
 
     {"reg_no":<reg-number>, "dob":<dob>, "campus":<campus>, "share":{"token":"ABC123","validity":24,"issued":"<timestamp>"},"status":{"message":"Successful Execution","code":0}}
 
-A share request returns the time table in JSON.
+A share request returns the timetable in JSON.
 
 
-Any erroneous response can be checked from the status code returned:
+Any erroneous response can be checked using the status code returned:
 
-  * 0 : success
-  * 11 : session timed out
-  * 12 : invalid credentials or error parsing the data
-  * 13 : error parsing the captcha
-  * 14 : token expired
-  * 15 : requested data is not available
-  * 50 : the feature is incomplete
-  * 89 : VIT servers are down / Connectivity Issue
-  * 97 : MongoLab Issue / Connectivity Issue
-  * 98 : Down for maintenance
-  * 99 : Unforeseen Error
+  * 0: Success
+  * 11: Session Timed Out
+  * 12: Invalid Credentials or Error Parsing Data
+  * 13: Error Parsing the Captcha
+  * 14: Token Expired
+  * 15: Requested Data Unavailable
+  * 50: Feature Incomplete
+  * 89: VIT servers are down / Connectivity Issue
+  * 97: MongoLab Issue / Connectivity Issue
+  * 98: Down for Maintenance
+  * 99: Unforeseen Error
 
-Any issues, bugs or features you would like to be added can be reported [here](https://github.com/aneesh-neelam/VITacademics/issues)
+Any issues, bugs or features you would like to be added can be reported [here](https://github.com/aneesh-neelam/VITacademics/issues). 
