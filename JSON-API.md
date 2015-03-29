@@ -85,4 +85,24 @@ Any erroneous response can be checked using the status code returned:
   * 98: Down for Maintenance
   * 99: Unforeseen Error
 
+###Key Legends:
+Course Type is present in a key called "course_type". It has the following values:
+
+* CBL Course: 1
+* LBC Course: 2
+* PBL Course: 3
+* RBL Course: 4
+* PBC Course with specific information (like Project Title, Guide): 5
+* PBC Course with no such information: 6
+* Unsupported Course Type: 0
+
+Marks Type is present in a key called "marks_type". It has the following values:
+
+* CBL Type: 1
+* LBC Type: 2
+* PBC Type: 3
+* PBL/RBL Type: 4
+* Unsupported Marks Type: 0
+
 Any issues, bugs or features you would like to be added can be reported [here](https://github.com/aneesh-neelam/VITacademics/issues). 
+
