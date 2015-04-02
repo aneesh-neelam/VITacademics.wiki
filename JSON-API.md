@@ -6,7 +6,7 @@ All data is received as JSON.
 ###Usage
 All requests to the API are HTTP POST Requests unless specified.
 
-####System API
+#####System API
 
 This is a HTTP GET Request. 
 
@@ -34,13 +34,13 @@ The data can be fetched (for the first time) or refreshed by the usage of the fo
 
 where the values for reg-number, dob, campus are the same as above. 
 
-####Token
+#####Token
 
 The token to share the timetable with a friend can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/token
 
-####Share
+#####Share
 
 The token obtained from above can be used to share timetable data who's credentials were used above to generate the token:
 
@@ -48,11 +48,11 @@ The token obtained from above can be used to share timetable data who's credenti
 
 Sharing can be done directly through:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
+    $ curl --data "regno=<reg-number>&dob=<dob>&receiver=<receiver-reg-number>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
 
 This returns the timetable of the person who's credentials were given.
 
-####Grades
+#####Grades
 
 The academic history and grades can be obtained by the following:
 
