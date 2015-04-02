@@ -43,7 +43,20 @@ Sharing can be done directly through:
 
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
 
-This returns the timetable of the person who's credentials were given.  
+This returns the timetable of the person who's credentials were given.
+
+####Grades
+
+The academic history and grades can be obtained by the following:
+
+    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/grades
+
+
+####System API
+
+This is a HTTP GET Request. 
+
+    $ curl https://vitacademics-rel.herokuapp.com/api/v2/system
 
 ###Return Values
 
@@ -70,6 +83,42 @@ A successful token generation would return the token in a JSON:
 
 A share request returns the timetable in JSON.
 
+A grades request returns the academic history in the following format:
+
+    {
+       reg_no: <reg-no>,
+       dob: <dob>,
+       campus: <campus>,
+       grades: [ List of All Courses Passed:
+                    {
+                        course_code:
+                        course_title:
+                        course_type:
+                        credits:
+                        grade:
+                        exam_held:
+                        result_date:
+                        option:
+                    }
+                ]
+        semester_wise: { List of Semesters - "examYear-examMonth" : { credits: , gpa: }}
+        credits_registered: 
+        credits_earned:
+        cgpa:
+        grade_summary: {"gradeValue": Number of Times Scored }
+        grades_refreshed:
+        cached:
+        status:
+    }
+
+A system request returns the details regarding the latest and supported versions of the Client Apps on iOS, Android and Windows Platforms in the following format:
+
+    {
+        "platform" : {"latest": , "supported": }
+        "messages": []
+        "status": {}
+    }
+
 
 Any erroneous response can be checked using the status code returned:
 
@@ -79,6 +128,7 @@ Any erroneous response can be checked using the status code returned:
   * 13: Error Parsing the Captcha
   * 14: Token Expired
   * 15: Requested Data Unavailable
+  * 16: Error Parsing Data / Invalid Credentials
   * 50: Feature Incomplete
   * 89: VIT servers are down / Connectivity Issue
   * 97: MongoLab Issue / Connectivity Issue
@@ -105,4 +155,3 @@ Marks Type is present in a key called "marks_type". It has the following values:
 * Unsupported Marks Type: 0
 
 Any issues, bugs or features you would like to be added can be reported [here](https://github.com/aneesh-neelam/VITacademics/issues). 
-
