@@ -1,6 +1,6 @@
 **VITacademics** is an app for managing academics in **VIT University, Vellore and Chennai campuses**. 
 
-This Server acts as a custom built API for our client applications on Android, iOS, Windows and even a WebApp. 
+This server acts as a custom built API for our client applications on Android, iOS, Windows and even a WebApp. 
 
 The VITacademics API server extracts data from the official VIT University websites for [Vellore Campus] (https://academics.vit.ac.in/parent/parent_login.asp) and [Chennai Campus] (http://27.251.102.132/parent)
 
