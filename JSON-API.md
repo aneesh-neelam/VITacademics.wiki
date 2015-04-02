@@ -4,7 +4,14 @@ Data is to be accessed through HTTP POST Requests to  `https://vitacademics-rel.
 All data is received as JSON.  
 
 ###Usage
-All requests to the API should be HTTP POST Requests.
+All requests to the API are HTTP POST Requests unless specified.
+
+####System API
+
+This is a HTTP GET Request. 
+
+    $ curl https://vitacademics-rel.herokuapp.com/api/v2/system
+
 
 #####Logging In
 The user has to first to login through the following Request:  
@@ -50,13 +57,6 @@ This returns the timetable of the person who's credentials were given.
 The academic history and grades can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/grades
-
-
-####System API
-
-This is a HTTP GET Request. 
-
-    $ curl https://vitacademics-rel.herokuapp.com/api/v2/system
 
 ###Return Values
 
@@ -124,7 +124,7 @@ Any erroneous response can be checked using the status code returned:
 
   * 0: Success
   * 11: Session Timed Out
-  * 12: Invalid Credentials or Error Parsing Data
+  * 12: Invalid Credentials
   * 13: Error Parsing the Captcha
   * 14: Token Expired
   * 15: Requested Data Unavailable
