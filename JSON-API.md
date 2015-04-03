@@ -44,7 +44,7 @@ The token to share the timetable with a friend can be obtained by the following:
 
 The token obtained from above can be used to share timetable data who's credentials were used above to generate the token:
 
-    $ curl --data "token=<token>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
+    $ curl --data "token=<token>&receiver=<receiver-reg-number>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
 
 Sharing can be done directly through:
 
