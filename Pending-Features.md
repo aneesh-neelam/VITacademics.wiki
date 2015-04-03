@@ -1,4 +1,4 @@
-The following features are still pending or are incomplete, ordered by priority: 
+The following features are still pending or are incomplete: 
 * SMS Support using TxtWeb - Any takers?
 * Client App Push Notifications (eg: GCM) - Any takers?
 * Notice System - Any takers?
