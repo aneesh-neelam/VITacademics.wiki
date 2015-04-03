@@ -1,6 +1,6 @@
 This is the API v2 Reference. For the Legacy API Reference, check [here](https://github.com/aneesh-neelam/VITacademics/wiki/Legacy-JSON-API). 
 
-Data is to be accessed through HTTP POST Requests to  `https://vitacademics-rel.herokuapp.com/`  
+Data is to be accessed through HTTP Requests to  `https://vitacademics-rel.herokuapp.com/`  
 All data is received as JSON.  
 
 ###Usage
