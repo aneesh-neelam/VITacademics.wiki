@@ -21,7 +21,7 @@ where:
 
   * reg-number is to be replaced with your registration number (case insensitive)  
   * dob is to be replaced with your date of birth (eg. 12051994)
-  * mobile is to be replaced with your Parent's mobile number *that is registered with VIT University* (eg: 9876543210)
+  * mobile is to be replaced with your Parent's mobile number *that is registered with VIT* (eg: 9876543210)
   * campus can have the values (case sensitive):
 
     * vellore
