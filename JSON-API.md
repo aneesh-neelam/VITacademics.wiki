@@ -1,4 +1,4 @@
-This is the API v2 Reference. For the Legacy API Reference, check [here](https://github.com/aneesh-neelam/VITacademics/wiki/Legacy-JSON-API). 
+This is the API Reference. 
 
 Data is to be accessed through HTTP Requests to  `https://vitacademics-rel.herokuapp.com/`  
 All data is received as JSON.  
@@ -16,11 +16,12 @@ This is a HTTP GET Request.
 #####Logging In
 The user has to first to login through the following Request:  
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/login
+    $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/login
 where:
 
   * reg-number is to be replaced with your registration number (case insensitive)  
   * dob is to be replaced with your date of birth (eg. 12051994)
+  * mobile is to be replaced with your Parent's mobile number ** that is registered with VIT University** (eg: 9876543210)
   * campus can have the values (case sensitive):
 
     * vellore
@@ -30,7 +31,7 @@ where:
 
 The data can be fetched (for the first time) or refreshed by the usage of the following request:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/refresh
+    $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/refresh
 
 where the values for reg-number, dob, campus are the same as above. 
 
@@ -38,7 +39,7 @@ where the values for reg-number, dob, campus are the same as above.
 
 The token to share the timetable with a friend can be obtained by the following:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/token
+    $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/token
 
 #####Share
 
@@ -48,7 +49,7 @@ The token obtained from above can be used to share timetable data who's credenti
 
 Sharing can be done directly through:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>&receiver=<receiver-reg-number>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
+    $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>&receiver=<receiver-reg-number>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/share
 
 This returns the timetable of the person who's credentials were given.
 
@@ -56,21 +57,21 @@ This returns the timetable of the person who's credentials were given.
 
 The academic history and grades can be obtained by the following:
 
-    $ curl --data "regno=<reg-number>&dob=<dob>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/grades
+    $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/grades
 
 ###Return Values
 
 A successful login returns a JSON object like the following:
 
-    {"reg_no":"<reg-number>","dob":"<dob>","campus":"<campus>","status":{"message":"Successful Execution","code":0}}
+    {"reg_no":"<reg-number>","dob":"<dob>","mobile":"<mobile>","campus":"<campus>","status":{"message":"Successful Execution","code":0}}
 
-A successful refresh would return a JSON having the Time Table, Course Data, Attendance, Marks for the user in the format:
+A successful refresh would return a JSON having the Course Data, Attendance, Marks for the user in the format:
 
     {
         reg_no:<reg-no>,
         dob: <dob>,
+        mobile: <mobile>,
         campus: <campus>,
-        timetable: {day:[list of class numbers (0s for gaps)]},
         courses: [{ all courses in a list with all details (faculty name, timings, attendance, marks}],
         semster: <semester-type>,
         refreshed: <timestamp>
@@ -79,7 +80,7 @@ A successful refresh would return a JSON having the Time Table, Course Data, Att
   
 A successful token generation would return the token in a JSON:
 
-    {"reg_no":<reg-number>, "dob":<dob>, "campus":<campus>, "share":{"token":"ABC123","validity":24,"issued":"<timestamp>"},"status":{"message":"Successful Execution","code":0}}
+    {"reg_no":<reg-number>, "dob":<dob>, "mobile":"<mobile>", "campus":<campus>, "share":{"token":"ABC123","validity":24,"issued":"<timestamp>"},"status":{"message":"Successful Execution","code":0}}
 
 A share request returns the timetable in JSON.
 
@@ -88,8 +89,9 @@ A grades request returns the academic history in the following format:
     {
        reg_no: <reg-no>,
        dob: <dob>,
+       mobile: <mobile>,
        campus: <campus>,
-       grades: [ List of All Courses Passed:
+       grades: [ List of All Courses:
                     {
                         course_code:
                         course_title:
@@ -130,6 +132,7 @@ Any erroneous response can be checked using the status code returned:
   * 15: Requested Data Unavailable
   * 16: Error Parsing Data / Invalid Credentials
   * 50: Feature Incomplete
+  * 60: Feature or Endpoint Deprecated
   * 89: VIT servers are down / Connectivity Issue
   * 97: MongoLab Issue / Connectivity Issue
   * 98: Down for Maintenance
