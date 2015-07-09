@@ -4,7 +4,7 @@ This server acts as a custom built API for our client applications on Android, i
 
 The VITacademics API server extracts data from the official VIT University websites for [Vellore Campus] (https://academics.vit.ac.in/parent/parent_login.asp) and [Chennai Campus] (http://27.251.102.132/parent)
 
-* The [release branch](https://github.com/aneesh-neelam/VITacademics/tree/0.16-release) is hosted [here](https://vitacademics-rel.herokuapp.com/)
+* The [release branch](https://github.com/aneesh-neelam/VITacademics/tree/release) is hosted [here](https://vitacademics-rel.herokuapp.com/)
 * The [staging branch](https://github.com/aneesh-neelam/VITacademics/tree/staging) is hosted [here](https://vitacademics-staging.herokuapp.com/)
 
 Check API Reference [here](https://github.com/aneesh-neelam/VITacademics/wiki/JSON-API). 
