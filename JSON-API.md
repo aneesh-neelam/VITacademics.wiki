@@ -59,6 +59,12 @@ The academic history and grades can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/grades
 
+#####Faculty Advisor Information
+
+The faculty advisor information can be obtained by the following:
+
+    $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/advisor
+
 ###Return Values
 
 A successful login returns a JSON object like the following:
@@ -112,6 +118,27 @@ A grades request returns the academic history in the following format:
         cached:
         status:
     }
+
+A successful fetch for Advisor Information would return the following JSON:
+
+    {
+         "reg_no": <reg-no>,
+         "dob": <dob>,
+         "mobile": <mobile>,
+         "campus": <campus>,
+         "advisor": {
+                        "name": string
+                        "designation": string
+                        "school": string
+                        "division": string
+                        "phone": string
+                        "email": string
+                        "cabin": string
+                        "intercom": string
+                    },
+         "status":{}
+    }
+
 
 A system request returns the details regarding the latest and supported versions of the Client Apps on iOS, Android and Windows Platforms in the following format:
 
