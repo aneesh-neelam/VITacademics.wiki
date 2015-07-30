@@ -1,5 +1,3 @@
 The following features are still pending or are incomplete: 
 * SMS Support using TxtWeb - Any takers?
-* Client App Push Notifications (eg: GCM) - Any takers?
-* Notice System - Any takers?
-* The WebApp - (partially completed by [Karthik Balakrishnan](https://github.com/karthikb351)) - Any takers?
+* Worker Process for Push Notifications etc. - Any takers?
