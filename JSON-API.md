@@ -65,11 +65,18 @@ The faculty advisor information can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/advisor
 
+#####Spotlight
+
+This is a HTTP GET Request. 
+
+    $ curl https://vitacademics-rel.herokuapp.com/api/v2/<campus>/spotlight
+
+
 ###Return Values
 
 A successful login returns a JSON object like the following:
 
-    {"reg_no":"<reg-number>","dob":"<dob>","mobile":"<mobile>","campus":"<campus>","status":{"message":"Successful Execution","code":0}}
+    {"reg_no":"<reg-number>","dob":"<dob>","mobile":"<mobile>","campus":"<campus>","name":"<name>","status":{"message":"Successful Execution","code":0}}
 
 A successful refresh would return a JSON having the Course Data, Attendance, Marks for the user in the format:
 
@@ -135,6 +142,18 @@ A successful fetch for Advisor Information would return the following JSON:
                         "email": string
                         "cabin": string
                         "intercom": string
+                    },
+         "status":{}
+    }
+
+A successful fetch for the spotlight returns data in the following JSON format:
+
+    {
+         "campus": <campus>,
+         "spotlight": {
+                        "academics": [{"text": string, "url": string}],
+                        "coe": [{"text": string, "url": string}],
+                        "research": [{"text": string, "url": string}]
                     },
          "status":{}
     }
