@@ -72,6 +72,13 @@ This is a HTTP GET Request.
     $ curl https://vitacademics-rel.herokuapp.com/api/v2/<campus>/spotlight
 
 
+#####Faculty Information
+
+The information regarding any faculty (Vellore Campus currently) can be obtained by the following:
+
+    $ curl https://vitacademics-rel.herokuapp.com/api/v2/vellore/faculty --data "name=<name-of-faculty-as-sent-in-course-details>"
+
+
 ###Return Values
 
 A successful login returns a JSON object like the following:
@@ -158,6 +165,16 @@ A successful fetch for the spotlight returns data in the following JSON format:
          "status":{}
     }
 
+A successful request for faculty information returns data in the following JSON format:
+
+    {
+         "name":
+         "room":
+         "open_hours":
+         "email":
+         "school":
+         "status":{}
+    }
 
 A system request returns the details regarding the latest and supported versions of the Client Apps on iOS, Android and Windows Platforms in the following format:
 
