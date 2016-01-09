@@ -170,7 +170,7 @@ A successful request for faculty information returns data in the following JSON 
     {
          "name": string
          "room": string
-         "open_hours": []
+         "open_hours": [{day: , start_time: , end_time: }]
          "email": string
          "school": string
          "status":{}
