@@ -168,11 +168,11 @@ A successful fetch for the spotlight returns data in the following JSON format:
 A successful request for faculty information returns data in the following JSON format:
 
     {
-         "name":
-         "room":
-         "open_hours":
-         "email":
-         "school":
+         "name": string
+         "room": string
+         "open_hours": []
+         "email": string
+         "school": string
          "status":{}
     }
 
