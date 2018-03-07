@@ -3,17 +3,17 @@ This is the API Reference.
 Data is to be accessed through HTTP Requests to  `https://vitacademics-rel.herokuapp.com/`  
 All data is received as JSON.  
 
-###Usage
+### Usage
 All requests to the API are HTTP POST Requests unless specified.
 
-#####System API
+##### System API
 
 This is a HTTP GET Request. 
 
     $ curl https://vitacademics-rel.herokuapp.com/api/v2/system
 
 
-#####Logging In
+##### Logging In
 The user has to first to login through the following Request:  
 
     $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/login
@@ -27,7 +27,7 @@ where:
     * vellore
     * chennai
 
-#####Fetching/Refreshing Data
+##### Fetching/Refreshing Data
 
 The data can be fetched (for the first time) or refreshed by the usage of the following request:
 
@@ -35,13 +35,13 @@ The data can be fetched (for the first time) or refreshed by the usage of the fo
 
 where the values for reg-number, dob, campus are the same as above. 
 
-#####Token
+##### Token
 
 The token to share the timetable with a friend can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/token
 
-#####Share
+##### Share
 
 The token obtained from above can be used to share timetable data who's credentials were used above to generate the token:
 
@@ -53,33 +53,33 @@ Sharing can be done directly through:
 
 This returns the timetable of the person who's credentials were given.
 
-#####Grades
+##### Grades
 
 The academic history and grades can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/grades
 
-#####Faculty Advisor Information
+##### Faculty Advisor Information
 
 The faculty advisor information can be obtained by the following:
 
     $ curl --data "regno=<reg-number>&dob=<dob>&mobile=<mobile>" https://vitacademics-rel.herokuapp.com/api/v2/<campus>/advisor
 
-#####Spotlight
+##### Spotlight
 
 This is a HTTP GET Request. 
 
     $ curl https://vitacademics-rel.herokuapp.com/api/v2/<campus>/spotlight
 
 
-#####Faculty Information
+##### Faculty Information
 
 The information regarding any faculty (Vellore Campus currently) can be obtained by the following:
 
     $ curl https://vitacademics-rel.herokuapp.com/api/v2/vellore/faculty --data "name=<name-of-faculty-as-sent-in-course-details>"
 
 
-###Return Values
+### Return Values
 
 A successful login returns a JSON object like the following:
 
@@ -201,7 +201,7 @@ Any erroneous response can be checked using the status code returned:
   * 98: Down for Maintenance
   * 99: Unforeseen Error
 
-###Key Legends:
+### Key Legends:
 Course Type is present in a key called "course_type". It has the following values:
 
 * CBL Course: 1
